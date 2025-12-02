@@ -259,6 +259,12 @@
         padding: 40px;
         height: auto;
     }
+    #sec2_container>#sec2_heading_name{
+        color: rgb(255, 7, 181);
+        text-decoration: underline;
+        text-underline-offset: 9px;
+        padding-bottom: 50px;
+    }
 
     .main_parts {
         color: white;
@@ -374,6 +380,12 @@
         background-color: #461755;
         padding: 30px 0px;
     }
+    #sec3_main2>#main2_p1>h3{
+        color: rgb(255, 7, 181);
+        text-decoration: underline;
+        text-underline-offset: 9px;
+        padding-bottom: 50px;
+    }
 
     /* ---------main2_p1------ */
     #main2_p1 {
@@ -454,9 +466,12 @@
     #main2_p5>h3 {
         align-self: self-start;
         color: white;
-        padding-left: 30px;
         padding-bottom: 20px;
         font-size: 25px;
+        color: rgb(255, 7, 181);
+        text-decoration: underline;
+        text-underline-offset: 9px;
+        padding-bottom: 50px;
     }
 
     .p5_main_boxes {
@@ -1187,5 +1202,14 @@
             right: 0;
             bottom: 0;
         }
+
+        #p2_text{
+            align-self: center;
+            justify-self: center;
+        }
+        #video_sec_text>p {
+        font-size: 20px;
+    }
+
 
     }
